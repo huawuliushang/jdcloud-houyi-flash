@@ -1,0 +1,20 @@
+# 固件/镜像不入库(版权与体积),AI_RUNBOOK.md Phase 1 含下载命令
+*.bin
+*.img
+*.itb
+*.mbn
+sha256sums
+expected.sha256
+actual.sha256
+payload*.json
+
+# 密钥与会话凭证绝不入库
+.ssh-key*
+*.pem
+askpass.sh
+.session*
+*sessionid*
+
+# 原厂备份不入库
+backup/
+gpt.cur
