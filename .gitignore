@@ -18,3 +18,12 @@ askpass.sh
 # 原厂备份不入库
 backup/
 gpt.cur
+jdc-key*
+jdc-rsa*
+telnet.mini.js
+uboot-github.mbn
+tools/tel-cmd.sh
+tools/jdc-inject.sh
+tools/ssh-router.sh
+tools/backup-part.sh
+tools/pull-part.sh
